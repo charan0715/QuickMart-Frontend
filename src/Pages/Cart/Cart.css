@@ -1,0 +1,157 @@
+/* --- Your existing (free) code --- */
+.cart-page {
+  padding: 20px;
+  max-width: 800px;
+  margin: 40px auto;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+.cart-page h1 {
+  text-align: center;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  background: #fdfdfd;
+}
+
+.cart-item h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+.cart-item p {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #e63946;
+  margin: 0;
+}
+
+
+.cart-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cart-controls button {
+  padding: 5px 12px;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.cart-controls button:hover {
+  background: #0056b3;
+}
+
+.cart-controls .remove-btn {
+  background-color: #dc3545;
+}
+.cart-controls .remove-btn:hover {
+  background-color: #a71d2a;
+}
+
+.cart-controls span {
+  font-size: 1.1rem;
+  font-weight: 600;
+  min-width: 20px;
+  text-align: center;
+}
+
+
+.cart-summary {
+  border-top: 2px solid #eee;
+  padding-top: 20px;
+  text-align: right;
+}
+
+.cart-summary h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.empty-cart {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 1.5rem;
+  color: #888;
+}
+
+/* --- (Free) CSS Added for Step 3 --- */
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end; /* Align to the right */
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.payment-options p {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #555;
+  margin: 0 0 5px 0;
+}
+
+.place-order-btn {
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 250px;
+}
+
+.place-order-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* (Free) COD Button */
+.cod-btn {
+  background-color: #ffc107;
+  color: #212529;
+}
+.cod-btn:hover:not(:disabled) {
+  background-color: #e0a800;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* (Free) Online Payment Button */
+.online-btn {
+  background-color: #28a745;
+  color: white;
+}
+.online-btn:hover:not(:disabled) {
+  background-color: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+

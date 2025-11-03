@@ -1,0 +1,152 @@
+/* Full page background */
+.register-page {
+  background: linear-gradient(135deg, #1976d2, #42a5f5); /* blue gradient */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* White card box */
+.register-box {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 420px;
+  animation: fadeIn 0.9s ease-in-out;
+}
+
+/* Heading */
+.register-box h2 {
+  text-align: center;
+  color: #1976d2; /* royal blue */
+  margin-bottom: 30px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Input styling */
+.form-control {
+  border-radius: 8px !important;
+  border: 1px solid #ccc;
+  box-shadow: none !important;
+  transition: all 0.3s ease;
+  padding: 12px;
+}
+
+.form-control:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 6px rgba(25, 118, 210, 0.4) !important;
+}
+
+/* Register button */
+.register-btn {
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  background-color: #ff7043 !important; /* orange CTA */
+  border: none;
+  transition: background 0.3s ease;
+  color: #fff;
+}
+
+.register-btn:hover {
+  background-color: #e64a19 !important;
+}
+
+/* Login link */
+.login-link {
+  display: block;
+  text-align: center;
+  margin-top: 18px;
+  color: #1976d2; /* royal blue */
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.login-link:hover {
+  color: #0d47a1; /* darker blue */
+  text-decoration: underline;
+}
+
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Default (desktop-first) styles already exist */
+
+/* Tablets (portrait mode and small laptops) */
+@media (max-width: 1024px) {
+  .login-box,
+  .register-box {
+    max-width: 500px;
+    padding: 30px;
+  }
+
+  .login-box h2,
+  .register-box h2 {
+    font-size: 1.6rem;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 768px) {
+  .login-box,
+  .register-box {
+    max-width: 90%;
+    padding: 25px;
+    border-radius: 10px;
+  }
+
+  .login-box h2,
+  .register-box h2 {
+    font-size: 1.4rem;
+  }
+
+  .form-control {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  .login-btn,
+  .register-btn {
+    font-size: 15px;
+    padding: 10px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .login-box,
+  .register-box {
+    max-width: 95%;
+    padding: 20px;
+  }
+
+  .login-box h2,
+  .register-box h2 {
+    font-size: 1.2rem;
+  }
+
+  .login-btn,
+  .register-btn {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .login-link {
+    font-size: 13px;
+  }
+}

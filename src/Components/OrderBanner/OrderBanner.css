@@ -1,0 +1,80 @@
+/* (Free) CSS for the "Swiggy-like" order banner */
+.order-banner-container {
+  position: fixed; /* Stick to the viewport */
+  bottom: 2rem; /* Float above the bottom */
+  left: 50%;
+  transform: translateX(-50%); /* Center the banner */
+  width: 90%;
+  max-width: 500px; /* Max width */
+  background-color: #28a745; /* Success green */
+  color: white;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1000; /* Stay on top of other content */
+  animation: slideInUp 0.5s ease-out; /* (Free) slide-in animation */
+}
+
+.order-banner-content {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap; /* Allow wrapping on small screens */
+}
+
+.order-banner-content p {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* (Free) "View My Orders" button style */
+.view-orders-btn {
+  background-color: #ffffff;
+  color: #28a745; /* Green text */
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  white-space: nowrap; /* Prevent button text wrapping */
+}
+
+.view-orders-btn:hover {
+  background-color: #f4f4f4;
+  transform: scale(1.05); /* (Free) slight pop effect */
+}
+
+/* (Free) "Close" button style (the 'x') */
+.close-banner-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 2rem; /* Make the 'x' larger */
+  font-weight: 300;
+  cursor: pointer;
+  padding: 0 0.5rem;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.close-banner-btn:hover {
+  opacity: 1;
+}
+
+/* (Free) CSS Keyframe animation */
+@keyframes slideInUp {
+  from {
+    transform: translate(-50%, 100px);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+}
+

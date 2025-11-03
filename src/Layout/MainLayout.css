@@ -1,0 +1,11 @@
+.main-layout-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.main-content {
+  /* This is the magic property! */
+  /* It tells this element to grow and fill */
+  /* all available space. */
+  flex-grow: 1;
+}
